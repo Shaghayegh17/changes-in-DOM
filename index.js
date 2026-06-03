@@ -14,3 +14,6 @@ setTimeout(() => {
 
 const bookbtn = document.querySelector("#book-text");
 bookbtn.style.cssText = "background-color:yellow ; color:blue; font-size:20px;";
+
+const price = document.querySelector("#book-price");
+console.log(price.dataset);
